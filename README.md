@@ -1,16 +1,18 @@
-## Hi there 👋
+# Alexis LONN
 
-<!--
-**alexislonn/alexislonn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+En reconversion vers le développement en intelligence artificielle.
+Je recherche une alternance de développeur IA.
 
-Here are some ideas to get you started:
+## En ce moment
+- Python, Pandas, SQL (Kaggle Learn) : en cours
+- Machine learning : à venir
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Terminé
+- Elements of AI, Université d'Helsinki
+
+## Mes dépôts
+- [Certificats](lien) : mes certificats de formation
+- [Projet 1](lien) : une phrase sur ce qu'il fait
+
+## Me retrouver
+- LinkedIn : [lien]
